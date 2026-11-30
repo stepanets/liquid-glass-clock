@@ -15,7 +15,21 @@ android {
         versionName = "1.0.0"
     }
 
+    // Shared debug key so CI and local debug APKs install over each other.
+    // Not a release key. Passwords are the public Android debug defaults.
+    signingConfigs {
+        getByName("debug") {
+            storeFile = file("debug.keystore")
+            storePassword = "android"
+            keyAlias = "androiddebugkey"
+            keyPassword = "android"
+        }
+    }
+
     buildTypes {
+        debug {
+            signingConfig = signingConfigs.getByName("debug")
+        }
         release {
             isMinifyEnabled = false
         }

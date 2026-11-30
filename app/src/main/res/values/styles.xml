@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        One translucent clock. Extra copies were stacking into a white frost.
+        Autosize grows the time until it meets the widget edges.
+    -->
+    <style name="GlassDigit">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textFontWeight">500</item>
+        <item name="android:fontFeatureSettings">tnum</item>
+        <item name="android:includeFontPadding">false</item>
+        <item name="android:textColor">@color/glass_digit</item>
+        <item name="android:autoSizeTextType">uniform</item>
+        <item name="android:autoSizeMinTextSize">20sp</item>
+        <item name="android:autoSizeMaxTextSize">480sp</item>
+        <item name="android:autoSizeStepGranularity">1sp</item>
+        <item name="android:importantForAccessibility">yes</item>
+    </style>
+</resources>
