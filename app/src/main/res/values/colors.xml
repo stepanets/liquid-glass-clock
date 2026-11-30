@@ -1,7 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="glass_text">#F7FAFF</color>
-    <color name="glass_text_secondary">#E6EEF8</color>
+    <color name="glass_digit">#EEF7FAFF</color>
+    <color name="glass_digit_highlight">#8CFFFFFF</color>
+    <color name="glass_digit_shadow">#C0101824</color>
+    <color name="glass_digit_cool">#F0B7D9FF</color>
+    <color name="glass_digit_warm">#F0FFD0C2</color>
     <color name="preview_text">#F4F8FF</color>
     <color name="preview_text_muted">#D6E4F5</color>
 </resources>

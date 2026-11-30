@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        Several TextClocks draw the same time. Offsets leave the cool rim, warm rim,
+        shadow, and highlight around the strokes, so the glass sits on the digits.
+    -->
+    <style name="GlassDigit">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:fontFamily">sans-serif-light</item>
+        <item name="android:textFontWeight">300</item>
+        <item name="android:fontFeatureSettings">tnum</item>
+        <item name="android:includeFontPadding">false</item>
+        <item name="android:letterSpacing">-0.04</item>
+        <item name="android:format12Hour">h:mm</item>
+        <item name="android:format24Hour">HH:mm</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:importantForAccessibility">no</item>
+    </style>
+
+    <style name="GlassDigit.Shadow">
+        <item name="android:textColor">@color/glass_digit_shadow</item>
+        <item name="android:translationY">2.5dp</item>
+        <item name="android:shadowColor">#80101824</item>
+        <item name="android:shadowDx">0</item>
+        <item name="android:shadowDy">2</item>
+        <item name="android:shadowRadius">6</item>
+    </style>
+
+    <style name="GlassDigit.Cool">
+        <item name="android:textColor">@color/glass_digit_cool</item>
+        <item name="android:translationX">-1.1dp</item>
+        <item name="android:translationY">-0.6dp</item>
+    </style>
+
+    <style name="GlassDigit.Warm">
+        <item name="android:textColor">@color/glass_digit_warm</item>
+        <item name="android:translationX">1.1dp</item>
+        <item name="android:translationY">0.8dp</item>
+    </style>
+
+    <style name="GlassDigit.Core">
+        <item name="android:textColor">@color/glass_digit</item>
+        <item name="android:shadowColor">#B3FFFFFF</item>
+        <item name="android:shadowDx">0</item>
+        <item name="android:shadowDy">-1</item>
+        <item name="android:shadowRadius">3</item>
+        <item name="android:importantForAccessibility">yes</item>
+    </style>
+
+    <style name="GlassDigit.Highlight">
+        <item name="android:textColor">@color/glass_digit_highlight</item>
+        <item name="android:translationY">-1dp</item>
+    </style>
+</resources>
