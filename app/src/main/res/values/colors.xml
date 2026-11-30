@@ -1,11 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Low alpha so the wallpaper stays visible through the strokes. -->
-    <color name="glass_digit">#47F7FAFF</color>
-    <color name="glass_digit_highlight">#33FFFFFF</color>
-    <color name="glass_digit_shadow">#4D101824</color>
-    <color name="glass_digit_cool">#479DDCFF</color>
-    <color name="glass_digit_warm">#47FFC1A6</color>
+    <!-- About 15% white. The wallpaper color stays dominant inside the strokes. -->
+    <color name="glass_digit">#26FFFFFF</color>
     <color name="preview_text">#F4F8FF</color>
     <color name="preview_text_muted">#D6E4F5</color>
 </resources>

@@ -1,35 +1,38 @@
 <?xml version="1.0" encoding="utf-8"?>
-<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:id="@+id/widget_root"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@android:color/transparent"
     android:clipChildren="false"
     android:clipToPadding="false"
-    android:padding="6dp">
+    android:orientation="vertical"
+    android:padding="2dp">
 
     <TextClock
-        style="@style/GlassDigit.Shadow"
+        style="@style/GlassDigit"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:format12Hour="h"
+        android:format24Hour="HH"
         android:gravity="center"
-        android:textSize="64sp" />
+        android:includeFontPadding="false"
+        android:letterSpacing="-0.04"
+        android:maxLines="1"
+        android:scaleX="2.12"
+        android:scaleY="1.12" />
 
     <TextClock
-        style="@style/GlassDigit.Cool"
+        style="@style/GlassDigit"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:format12Hour="mm"
+        android:format24Hour="mm"
         android:gravity="center"
-        android:textSize="64sp" />
-
-    <TextClock
-        style="@style/GlassDigit.Warm"
-        android:gravity="center"
-        android:textSize="64sp" />
-
-    <TextClock
-        style="@style/GlassDigit.Core"
-        android:gravity="center"
-        android:textSize="64sp" />
-
-    <TextClock
-        style="@style/GlassDigit.Highlight"
-        android:gravity="center"
-        android:textSize="64sp" />
-</FrameLayout>
+        android:includeFontPadding="false"
+        android:importantForAccessibility="no"
+        android:letterSpacing="-0.04"
+        android:maxLines="1"
+        android:scaleX="2.12"
+        android:scaleY="1.12" />
+</LinearLayout>

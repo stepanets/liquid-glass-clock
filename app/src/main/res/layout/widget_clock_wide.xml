@@ -6,31 +6,16 @@
     android:background="@android:color/transparent"
     android:clipChildren="false"
     android:clipToPadding="false"
-    android:paddingHorizontal="8dp"
-    android:paddingVertical="4dp">
+    android:padding="2dp">
 
     <TextClock
-        style="@style/GlassDigit.Shadow"
-        android:gravity="start|center_vertical"
-        android:textSize="96sp" />
-
-    <TextClock
-        style="@style/GlassDigit.Cool"
-        android:gravity="start|center_vertical"
-        android:textSize="96sp" />
-
-    <TextClock
-        style="@style/GlassDigit.Warm"
-        android:gravity="start|center_vertical"
-        android:textSize="96sp" />
-
-    <TextClock
-        style="@style/GlassDigit.Core"
-        android:gravity="start|center_vertical"
-        android:textSize="96sp" />
-
-    <TextClock
-        style="@style/GlassDigit.Highlight"
-        android:gravity="start|center_vertical"
-        android:textSize="96sp" />
+        style="@style/GlassDigit"
+        android:format12Hour="h:mm"
+        android:format24Hour="HH:mm"
+        android:gravity="center"
+        android:includeFontPadding="false"
+        android:letterSpacing="-0.05"
+        android:maxLines="1"
+        android:scaleX="1.18"
+        android:scaleY="1.32" />
 </FrameLayout>

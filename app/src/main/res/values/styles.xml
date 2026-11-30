@@ -1,56 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!--
-        Several TextClocks draw the same time. The body is translucent, and the
-        offsets only leave a rim, so the wallpaper shows through the digits.
-        Autosize grows the time until it fills the widget.
+        One translucent clock. Extra copies were stacking into a white frost.
+        Autosize grows the time until it meets the widget edges.
     -->
     <style name="GlassDigit">
         <item name="android:layout_width">match_parent</item>
         <item name="android:layout_height">match_parent</item>
         <item name="android:fontFamily">sans-serif</item>
-        <item name="android:textFontWeight">400</item>
+        <item name="android:textFontWeight">500</item>
         <item name="android:fontFeatureSettings">tnum</item>
         <item name="android:includeFontPadding">false</item>
-        <item name="android:letterSpacing">-0.03</item>
-        <item name="android:format12Hour">h:mm</item>
-        <item name="android:format24Hour">HH:mm</item>
-        <item name="android:maxLines">1</item>
-        <item name="android:autoSizeTextType">uniform</item>
-        <item name="android:autoSizeMinTextSize">28sp</item>
-        <item name="android:autoSizeMaxTextSize">220sp</item>
-        <item name="android:autoSizeStepGranularity">1sp</item>
-        <item name="android:importantForAccessibility">no</item>
-    </style>
-
-    <style name="GlassDigit.Shadow">
-        <item name="android:textColor">@color/glass_digit_shadow</item>
-        <item name="android:translationY">5dp</item>
-        <item name="android:shadowColor">#40101824</item>
-        <item name="android:shadowDx">0</item>
-        <item name="android:shadowDy">3</item>
-        <item name="android:shadowRadius">8</item>
-    </style>
-
-    <style name="GlassDigit.Cool">
-        <item name="android:textColor">@color/glass_digit_cool</item>
-        <item name="android:translationX">-2.5dp</item>
-        <item name="android:translationY">-1.5dp</item>
-    </style>
-
-    <style name="GlassDigit.Warm">
-        <item name="android:textColor">@color/glass_digit_warm</item>
-        <item name="android:translationX">2.5dp</item>
-        <item name="android:translationY">1.8dp</item>
-    </style>
-
-    <style name="GlassDigit.Core">
         <item name="android:textColor">@color/glass_digit</item>
+        <item name="android:autoSizeTextType">uniform</item>
+        <item name="android:autoSizeMinTextSize">20sp</item>
+        <item name="android:autoSizeMaxTextSize">480sp</item>
+        <item name="android:autoSizeStepGranularity">1sp</item>
         <item name="android:importantForAccessibility">yes</item>
-    </style>
-
-    <style name="GlassDigit.Highlight">
-        <item name="android:textColor">@color/glass_digit_highlight</item>
-        <item name="android:translationY">-2dp</item>
     </style>
 </resources>
